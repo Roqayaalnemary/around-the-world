@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حول العالم | Around the World</title>
+<meta name="claude:search" content="عرض تقديمي تفاعلي سينمائي بالعربية لمسابقة أعلام 15 دولة: كوكب أرض ثلاثي الأبعاد، علم متموّج، مؤقت 10 ثوانٍ، خيارات مساعدة، وكشف الإجابة مع مشهد سياحي ومعلومة. لوحة تحكم واختصارات لوحة مفاتيح.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=Tajawal:wght@500;900&display=swap">
+<style>
+:root{--ink:#f4f6ff;--mut:#bfc8ee;--glass:rgba(12,18,48,.5);--bd:rgba(255,255,255,.2);--a:#5ec8ff;--gold:#f2c46d;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;overflow:hidden;background:#02030c;color:var(--ink);font-family:'IBM Plex Sans Arabic','Tajawal',Tahoma,sans-serif}
+#sc,#gl,#vg{position:fixed;inset:0;width:100%;height:100%;display:block}
+#sc{object-fit:cover;opacity:0;transition:opacity 1s,filter 1.8s cubic-bezier(.2,.7,.2,1),transform 9s ease-out;filter:blur(16px) brightness(.4);transform:scale(1.12)}
+#sc.on{opacity:1}
+#sc.rev{filter:blur(0) brightness(1) saturate(1.1);transform:scale(1)}
+#vg{pointer-events:none;background:radial-gradient(120% 90% at 50% 40%,transparent 40%,rgba(0,0,10,.75)),linear-gradient(0deg,rgba(0,0,12,.75),transparent 45%)}
+#ui{position:fixed;inset:0;pointer-events:none}
+#ui *{box-sizing:border-box}
+.glass{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.2);pointer-events:auto}
+.in{animation:in .9s cubic-bezier(.2,.8,.2,1) both}
+@keyframes in{from{opacity:0;transform:translateY(24px);filter:blur(8px)}}
+.side{position:absolute;inset:0;display:flex;align-items:center;padding:0 6vw}
+.side .glass{width:min(46vw,640px);padding:clamp(22px,3vw,46px)}
+h1{margin:0;font-family:Tajawal,sans-serif;font-size:clamp(46px,7vw,104px);font-weight:900;line-height:1.05;letter-spacing:-.01em}
+.en2{direction:ltr;text-align:right;font-size:clamp(14px,1.6vw,24px);letter-spacing:.5em;color:var(--gold);margin:.4em 0 1em;font-weight:700}
+h2{margin:0 0 .5em;font-size:clamp(24px,3vw,42px);font-family:Tajawal,sans-serif;font-weight:900}
+p{margin:.2em 0 1.2em;color:var(--mut);font-size:clamp(17px,1.8vw,26px);line-height:1.6}
+.btn{font:inherit;font-weight:700;color:#04101e;border:0;padding:.65em 1.5em;border-radius:12px;background:linear-gradient(135deg,var(--gold),#ffe3a3);cursor:pointer;font-size:clamp(16px,1.5vw,22px);transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}
+.btn:focus-visible,#bar button:focus-visible,.oc:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.pulse{animation:pl 1.4s infinite}
+@keyframes pl{50%{box-shadow:0 0 0 14px rgba(242,196,109,.18)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;width:min(92vw,1100px)}
+.cards .glass{padding:22px 14px;text-align:center;font-weight:700;font-size:clamp(16px,1.6vw,24px);line-height:1.5}
+.cards b{display:block;font-size:2.4em;margin-bottom:.2em}
+.mid{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+.top{position:absolute;top:2.5vh;left:3vw;right:3vw;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.chip{padding:.45em 1.1em;font-weight:700;font-size:clamp(14px,1.5vw,22px);border-radius:999px}
+.q{font-family:Tajawal,sans-serif;font-weight:900;font-size:clamp(20px,2.6vw,38px)}
+.dots{display:flex;gap:5px}.dots i{width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.22)}.dots i.cur{background:var(--gold);box-shadow:0 0 10px var(--gold)}.dots i.d{background:rgba(255,255,255,.7)}
+.timer{position:absolute;top:10vh;inset-inline-start:3vw;width:clamp(76px,8vw,116px);height:clamp(76px,8vw,116px);border-radius:50%;display:grid;place-items:center;text-align:center}
+.timer svg{position:absolute;inset:0;transform:rotate(-90deg)}.timer circle{fill:none;stroke-width:6}
+#tr{stroke:var(--a);stroke-linecap:round;transition:stroke-dashoffset 1s linear}
+.timer.w #tr{stroke:#ff5a6e}.timer.w{animation:pl .5s infinite;box-shadow:0 0 30px rgba(255,90,110,.5)}
+#tn{font-size:clamp(26px,3vw,44px);font-weight:900;font-family:Tajawal,sans-serif}
+.opts{position:absolute;left:50%;transform:translateX(-50%);bottom:17vh;width:min(94vw,1100px);display:grid;grid-template-columns:repeat(4,1fr);gap:12px;transition:bottom .8s,top .8s}
+.opts.top{bottom:auto;top:9vh;gap:8px;transform:translateX(-50%) scale(.8);transform-origin:top center}
+.oc{font:inherit;color:var(--ink);cursor:pointer;padding:.9em .6em;border-radius:16px;background:var(--glass);border:1px solid var(--bd);backdrop-filter:blur(14px);font-size:clamp(16px,1.9vw,28px);font-weight:700;display:flex;flex-direction:column;gap:2px;align-items:center;animation:in .6s both;transition:transform .2s,background .3s}
+.oc:nth-child(2){animation-delay:.08s}.oc:nth-child(3){animation-delay:.16s}.oc:nth-child(4){animation-delay:.24s}
+.oc small{direction:ltr;font-size:.62em;color:var(--mut)}
+.oc:hover{transform:translateY(-3px)}.oc.pk{border-color:var(--a);background:rgba(94,200,255,.22)}
+.oc.ok{background:rgba(61,220,151,.35);border-color:#3ddc97;box-shadow:0 0 30px rgba(61,220,151,.5)}.oc.dim{opacity:.4}
+.info{position:absolute;left:50%;transform:translateX(-50%);bottom:15vh;width:min(94vw,860px);padding:clamp(16px,2vw,30px);text-align:center;animation:rise 1.2s .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translate(-50%,40px)}}
+.ar{font-family:Tajawal,sans-serif;font-size:clamp(44px,7vw,100px);font-weight:900;line-height:1.05;background:linear-gradient(120deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.en{direction:ltr;font-size:clamp(18px,2.2vw,32px);color:var(--a);font-weight:700;letter-spacing:.2em;margin:.1em 0 .4em}
+.fact{margin:0 auto;color:var(--ink);max-width:36em;font-size:clamp(17px,1.9vw,28px)}
+#bar{position:fixed;bottom:2.5vh;left:50%;transform:translateX(-50%);display:flex;gap:6px;padding:7px;z-index:5;border-radius:16px}
+#bar button{font:inherit;font-size:clamp(13px,1.2vw,18px);color:var(--ink);background:transparent;border:0;padding:.6em 1em;border-radius:11px;cursor:pointer;white-space:nowrap}
+#bar button:hover{background:rgba(255,255,255,.14)}#bar button[disabled]{opacity:.3;pointer-events:none}
+#bar .main{background:linear-gradient(135deg,var(--gold),#ffe3a3);color:#04101e;font-weight:700}
+@media (max-aspect-ratio:1/1){.side{align-items:flex-end;padding:0 4vw 14vh}.side .glass{width:100%}.opts{grid-template-columns:1fr 1fr;bottom:20vh}}
+@media (prefers-reduced-motion:reduce){.in,.pulse,.oc,.info{animation:none}}
+</style>
+</head>
+<body>
+<canvas id="sc" width="1280" height="720"></canvas><div id="vg"></div><canvas id="gl"></canvas><div id="ui"></div>
+<div id="bar" class="glass"><button data-a="prev">▶ السابق</button><button data-a="next">التالي ◀</button><button data-a="reset">↻ إعادة المؤقت</button><button data-a="opts">إظهار الخيارات</button><button data-a="reveal" class="main">كشف الإجابة</button><button data-a="fs">⛶ ملء الشاشة</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const EARTH_URL='';/* GitHub Pages: ضع هنا رابط خريطة Earth حقيقية (equirectangular) لتحل محل الخريطة المولّدة */
+const Rc=(c,col,x,y,w,h)=>{c.fillStyle=col;c.fillRect(x,y,w,h)};
+const Ci=(c,col,x,y,r)=>{c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,7);c.fill()};
+const P=(c,col,p)=>{c.fillStyle=col;c.beginPath();p.forEach(([x,y],k)=>k?c.lineTo(x,y):c.moveTo(x,y));c.closePath();c.fill()};
+const St=(c,col,cx,cy,Ro,Ri,n,rot)=>{c.fillStyle=col;c.beginPath();for(let k=0;k<2*n;k++){const r=k%2?Ri:Ro,a=rot+k*Math.PI/n;c.lineTo(cx+r*Math.cos(a),cy+r*Math.sin(a))}c.closePath();c.fill()};
+const U=-Math.PI/2;
+const sky=(c,a,b,d)=>{const g=c.createLinearGradient(0,0,0,720);g.addColorStop(0,a);g.addColorStop(.62,b);g.addColorStop(1,d);c.fillStyle=g;c.fillRect(0,0,1280,720)};
+const sym=(cx,h)=>{const o=h.map(([x,y])=>[cx+x,y]);return o.concat(h.slice().reverse().map(([x,y])=>[cx-x,y]))};
+const rnd=s=>{const n=Math.sin(s*91.7)*43758.5;return n-Math.floor(n)};
+const palm=(c,x,y,s)=>{c.strokeStyle='#4a3420';c.lineWidth=9*s;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+30*s,y-90*s,x+10*s,y-170*s);c.stroke();c.strokeStyle='#1f7a45';c.lineWidth=7*s;for(let k=0;k<7;k++){const a=-Math.PI*(k/6);c.beginPath();c.moveTo(x+10*s,y-170*s);c.quadraticCurveTo(x+10*s+Math.cos(a)*50*s,y-210*s+Math.sin(a)*20*s,x+10*s+Math.cos(a)*90*s,y-150*s-Math.sin(a)*10*s);c.stroke()}};
+const pine=(c,x,y,s,col)=>{for(let k=0;k<3;k++)P(c,col,[[x,y-70*s-k*30*s],[x+28*s-k*4*s,y-k*30*s],[x-28*s+k*4*s,y-k*30*s]])};
+/* الأعلام والمشاهد */
+const FL=[
+{ar:'الفلبين',en:'Philippines',ac:'#2ec4c9',f:'أرخبيل يضم أكثر من 7 آلاف جزيرة في المحيط الهادئ.',
+ d:c=>{Rc(c,'#0038A8',0,0,600,200);Rc(c,'#CE1126',0,200,600,200);P(c,'#fff',[[0,0],[346,200],[0,400]]);Ci(c,'#FCD116',105,200,30);c.strokeStyle='#FCD116';c.lineWidth=5;for(let k=0;k<8;k++){const a=k*Math.PI/4;c.beginPath();c.moveTo(105+38*Math.cos(a),200+38*Math.sin(a));c.lineTo(105+62*Math.cos(a),200+62*Math.sin(a));c.stroke()}[[30,45],[30,355],[205,200]].forEach(([x,y])=>St(c,'#FCD116',x,y,24,10,5,U))},
+ s:c=>{sky(c,'#4cc3ff','#bff0ff','#2ec4c9');Ci(c,'#fff6c0',1000,150,60);const g=c.createLinearGradient(0,470,0,720);g.addColorStop(0,'#27d0cf');g.addColorStop(1,'#0a6f9a');c.fillStyle=g;c.fillRect(0,470,1280,250);[[160,470,90,240,'#3d7a52'],[560,470,150,330,'#2f6b45'],[930,470,110,280,'#3d7a52']].forEach(([x,y,w,h,col])=>{P(c,'#cfc7b0',[[x-w,y],[x-w*.8,y-h*.4],[x-w*.4,y-h],[x+w*.3,y-h*.95],[x+w*.8,y-h*.4],[x+w,y]]);P(c,col,[[x-w*.5,y-h*.7],[x-w*.4,y-h],[x+w*.3,y-h*.95],[x+w*.6,y-h*.65],[x,y-h*.6]])});palm(c,1120,560,1.2);palm(c,110,600,1)}},
+{ar:'تونس',en:'Tunisia',ac:'#e0793e',f:'على أرضها قرطاج، المدينة القديمة التي نافست روما.',
+ d:c=>{Rc(c,'#E70013',0,0,600,400);Ci(c,'#fff',300,200,105);Ci(c,'#E70013',300,200,76);Ci(c,'#fff',318,200,62);St(c,'#E70013',325,200,36,14,5,U+.2)},
+ s:c=>{sky(c,'#ff8a4f','#ffd08a','#e0b070');Ci(c,'#fff0c0',640,360,90);Rc(c,'#d9a867',0,500,1280,220);Rc(c,'#c48a54',250,250,780,250);Rc(c,'#d49c64',250,240,780,22);for(let r=0;r<3;r++)for(let k=0;k<13;k++){const x=285+k*58,y=300+r*64;c.fillStyle='#4a2a18';c.beginPath();c.arc(x,y+30,20,Math.PI,0);c.lineTo(x+20,y+56);c.lineTo(x-20,y+56);c.fill()}}},
+{ar:'النرويج',en:'Norway',ac:'#5fe3a8',f:'مضايقها البحرية العميقة نحتتها الأنهار الجليدية.',
+ d:c=>{Rc(c,'#BA0C2F',0,0,600,400);Rc(c,'#fff',140,0,90,400);Rc(c,'#fff',0,155,600,90);Rc(c,'#00205B',165,0,40,400);Rc(c,'#00205B',0,180,600,40)},
+ s:c=>{sky(c,'#01070f','#0a2a45','#123f5c');for(let k=0;k<120;k++)Ci(c,'rgba(255,255,255,.8)',rnd(k)*1280,rnd(k+9)*360,rnd(k+3)*1.6);for(let b=0;b<3;b++){const g=c.createLinearGradient(0,60,0,380);g.addColorStop(0,'rgba(80,255,170,0)');g.addColorStop(.5,'rgba(80,255,170,.45)');g.addColorStop(1,'rgba(120,120,255,0)');c.fillStyle=g;c.beginPath();c.moveTo(0,380);for(let x=0;x<=1280;x+=40)c.lineTo(x,150+b*40+Math.sin(x/160+b*2)*70);c.lineTo(1280,380);c.fill()}P(c,'#07121f',[[0,500],[0,330],[160,250],[300,400],[460,260],[560,500]]);P(c,'#0a1828',[[720,500],[900,240],[1040,380],[1180,230],[1280,330],[1280,500]]);Rc(c,'#0e3a50',0,500,1280,220);Rc(c,'#c0392b',600,470,50,30);P(c,'#7a2018',[[595,470],[625,445],[655,470]])}},
+{ar:'إسبانيا',en:'Spain',ac:'#ff8a5a',f:'بدأ بناء ساغرادا فاميليا عام 1882، واستمرت أعمالها أكثر من قرن.',
+ d:c=>{Rc(c,'#AA151B',0,0,600,400);Rc(c,'#F1BF00',0,100,600,200);Rc(c,'#AA151B',150,150,80,110);Rc(c,'#F1BF00',160,160,60,50);Rc(c,'#c0902a',150,140,80,12)},
+ s:c=>{sky(c,'#5a3a9a','#ff7a59','#ffc070');Ci(c,'#ffe9b0',900,330,70);Rc(c,'#2a1a2a',0,560,1280,160);[[330,260],[450,200],[580,120],[700,70],[830,150],[950,230]].forEach(([x,y],k)=>{const w=30+(k===3?14:0);P(c,'#d2a878',[[x-w,560],[x-w+8,y+40],[x,y],[x+w-8,y+40],[x+w,560]]);for(let j=0;j<7;j++)Rc(c,'#7a5a3a',x-4,y+50+j*50,8,16)});}},
+{ar:'ألمانيا',en:'Germany',ac:'#f0b050',f:'بوابة براندنبورغ صارت رمزاً لإعادة توحيد البلاد عام 1990.',
+ d:c=>{Rc(c,'#000',0,0,600,134);Rc(c,'#DD0000',0,134,600,133);Rc(c,'#FFCE00',0,267,600,133)},
+ s:c=>{sky(c,'#1a2a55','#6b86c8','#f0b878');Rc(c,'#3a4a3a',0,560,1280,160);Rc(c,'#e3d3aa',240,300,800,40);Rc(c,'#d9c9a0',270,250,740,50);Rc(c,'#e3d3aa',240,340,800,30);for(let k=0;k<6;k++)Rc(c,'#e8d9b0',270+k*135,370,60,190);Rc(c,'#c9b98a',270,560,740,20);P(c,'#4f8a68',[[560,250],[600,180],[680,180],[720,250]]);Ci(c,'#4f8a68',640,160,26)}},
+{ar:'بولندا',en:'Poland',ac:'#e07a5a',f:'يُعزف نداء البوق من برج كنيسة القديسة مريم في كراكوف كل ساعة.',
+ d:c=>{Rc(c,'#fff',0,0,600,200);Rc(c,'#DC143C',0,200,600,200)},
+ s:c=>{sky(c,'#3a5a9c','#9cc0e8','#f2d8b0');Rc(c,'#8a7a6a',0,560,1280,160);Rc(c,'#a84a3a',470,220,110,340);P(c,'#7a3028',[[470,220],[525,60],[580,220]]);Rc(c,'#a84a3a',620,320,100,240);P(c,'#d8b24a',[[610,320],[670,230],[730,320]]);[[100,'#e8c070'],[260,'#9ac0d8'],[800,'#e0a0a0'],[960,'#a8d0a0'],[1100,'#e8c070']].forEach(([x,col],k)=>{Rc(c,col,x,400+k%2*40,130,160-k%2*40);P(c,'#6a4a3a',[[x-8,400+k%2*40],[x+65,350+k%2*40],[x+138,400+k%2*40]])})}},
+{ar:'بلجيكا',en:'Belgium',ac:'#e8b84a',f:'تُفرش في ساحة غراند بلاس سجادة من الزهور كل عامين تقريباً.',
+ d:c=>{Rc(c,'#000',0,0,200,400);Rc(c,'#FDDA24',200,0,200,400);Rc(c,'#EF3340',400,0,200,400)},
+ s:c=>{sky(c,'#35466f','#8fa0c8','#f0c98a');Rc(c,'#6a5a4a',0,560,1280,160);Rc(c,'#c9a860',590,200,100,360);P(c,'#a88a40',[[580,200],[640,40],[700,200]]);Rc(c,'#b89850',560,300,160,260);[[90,0],[1070,0],[270,1],[890,1]].forEach(([x,k])=>{for(let s=0;s<5;s++)Rc(c,s%2?'#d8b868':'#c4a258',x+s*14,330+k*40+s*26,180-s*28,230-k*40-s*26+(5-s)*0)})}},
+{ar:'ماليزيا',en:'Malaysia',ac:'#ff7a9a',f:'كان برجا بتروناس أطول مبنيين في العالم بين 1998 و2004.',
+ d:c=>{for(let k=0;k<14;k++)Rc(c,k%2?'#fff':'#CC0001',0,k*400/14,600,400/14+1);Rc(c,'#010066',0,0,300,214);Ci(c,'#FFCC00',112,107,62);Ci(c,'#010066',132,107,52);St(c,'#FFCC00',205,107,60,26,14,U)},
+ s:c=>{sky(c,'#14123d','#6b2f8a','#ff8a5a');for(let k=0;k<30;k++){const h=80+rnd(k)*170;Rc(c,'#1b1440',k*44,560-h,36,h)}[[470,590],[690,810]].forEach(([a,b])=>{const m=(a+b)/2;P(c,'#c8d0e8',[[a,560],[a+10,300],[m-14,200],[m-4,120],[m,70],[m+4,120],[m+14,200],[b-10,300],[b,560]]);for(let k=0;k<60;k++)Rc(c,'rgba(255,220,120,.7)',a+14+rnd(k+a)*90,150+rnd(k*3+a)*390,5,7)});Rc(c,'#e0e6f5',585,340,110,14);Rc(c,'#0a0820',0,560,1280,160)}},
+{ar:'سريلانكا',en:'Sri Lanka',ac:'#ffb067',f:'صخرة سيجيريا قلعة من القرن الخامس تُعرف بـ«صخرة الأسد».',
+ d:c=>{Rc(c,'#FFBE29',0,0,600,400);Rc(c,'#8D153A',20,20,560,360);Rc(c,'#00534E',45,45,40,310);Rc(c,'#EB7400',90,45,40,310);Rc(c,'#8D153A',150,45,405,310);c.fillStyle='#FFBE29';c.beginPath();c.ellipse(350,215,95,60,0,0,7);c.fill();Ci(c,'#FFBE29',280,160,42);c.strokeStyle='#FFBE29';c.lineWidth=9;c.beginPath();c.moveTo(330,125);c.lineTo(470,305);c.stroke();[[170,65],[535,65],[170,335],[535,335]].forEach(([x,y])=>Ci(c,'#FFBE29',x,y,14))},
+ s:c=>{sky(c,'#ff9f5a','#ffe0a8','#bde0a0');Ci(c,'#fff2c0',300,300,70);P(c,'#7a5a42',[[470,560],[500,230],[540,215],[760,215],[800,235],[830,560]]);P(c,'#9a7656',[[640,560],[700,225],[760,215],[830,560]]);Rc(c,'#3f8a4a',500,205,300,22);Rc(c,'#2d6a3a',0,540,1280,180);for(let k=0;k<50;k++)Ci(c,k%2?'#2f7a40':'#3f9050',rnd(k)*1280,540+rnd(k+5)*80,34+rnd(k+2)*24)}},
+{ar:'كازاخستان',en:'Kazakhstan',ac:'#5aa8f0',f:'أكبر دولة في العالم لا تطل على بحر مفتوح.',
+ d:c=>{Rc(c,'#00AFCA',0,0,600,400);Rc(c,'#FEC50C',20,20,50,360);Ci(c,'#FEC50C',330,160,62);c.strokeStyle='#FEC50C';c.lineWidth=7;for(let k=0;k<32;k++){const a=k*Math.PI/16;c.beginPath();c.moveTo(330+70*Math.cos(a),160+70*Math.sin(a));c.lineTo(330+95*Math.cos(a),160+95*Math.sin(a));c.stroke()}c.beginPath();c.arc(330,260,100,.15*Math.PI,.85*Math.PI);c.lineWidth=14;c.stroke()},
+ s:c=>{sky(c,'#2a7bd0','#8dc3f2','#dfe8c0');[[100,200],[500,150],[900,230]].forEach(([x,y])=>{Ci(c,'rgba(255,255,255,.85)',x,y,50);Ci(c,'rgba(255,255,255,.85)',x+60,y+10,40);Ci(c,'rgba(255,255,255,.85)',x-55,y+14,36)});P(c,'#6a7a9a',[[0,480],[200,300],[330,400],[520,250],[700,420],[900,290],[1100,400],[1280,320],[1280,480]]);P(c,'#fff',[[520,250],[470,310],[520,290],[560,320]]);P(c,'#fff',[[900,290],[860,340],[905,320],[940,350]]);const g=c.createLinearGradient(0,470,0,720);g.addColorStop(0,'#c0b060');g.addColorStop(1,'#7a8a3a');c.fillStyle=g;c.fillRect(0,470,1280,250);c.fillStyle='#f4efe0';c.beginPath();c.arc(640,600,95,Math.PI,0);c.fill();Rc(c,'#f4efe0',545,600,190,50);Rc(c,'#7a4a2a',620,590,40,60);Rc(c,'#d04a3a',545,610,190,10)}},
+{ar:'اليابان',en:'Japan',ac:'#ff9aa8',f:'جبل فوجي أعلى قمة في اليابان بارتفاع 3776 متراً.',
+ d:c=>{Rc(c,'#fff',0,0,600,400);Ci(c,'#BC002D',300,200,120)},
+ s:c=>{sky(c,'#ffc0c8','#ffe6dc','#bcd8f0');Ci(c,'#e8334a',640,230,90);P(c,'#5a77b0',[[200,560],[560,230],[600,205],[680,205],[720,230],[1080,560]]);P(c,'#fff',[[560,230],[600,205],[680,205],[720,230],[690,255],[660,235],[630,262],[600,235]]);Rc(c,'#3f5f98',0,540,1280,180);for(let k=0;k<120;k++)Ci(c,rnd(k)>.5?'#ffb7c5':'#ff8fab',rnd(k+1)*1280,380+rnd(k+2)*300,4+rnd(k+3)*8);Rc(c,'#5a3a30',90,300,14,300);for(let k=0;k<40;k++)Ci(c,'#ffb7c5',60+rnd(k+8)*110,250+rnd(k+9)*100,14)}},
+{ar:'تركيا',en:'Türkiye',ac:'#f09a5a',f:'ظلت آيا صوفيا قرابة ألف عام أكبر كاتدرائية في العالم.',
+ d:c=>{Rc(c,'#E30A17',0,0,600,400);Ci(c,'#fff',230,200,100);Ci(c,'#E30A17',262,200,80);St(c,'#fff',370,200,52,20,5,Math.PI)},
+ s:c=>{sky(c,'#274a8c','#f09a5a','#ffd9a0');Ci(c,'#ffe9b0',200,340,60);Rc(c,'#d4a47a',380,340,520,220);c.fillStyle='#cfb592';c.beginPath();c.arc(640,340,150,Math.PI,0);c.fill();c.beginPath();c.arc(450,360,70,Math.PI,0);c.fill();c.beginPath();c.arc(830,360,70,Math.PI,0);c.fill();Ci(c,'#e8d6b0',640,190,10);[[320],[960],[250],[1030]].forEach(([x],k)=>{const h=k<2?330:260;Rc(c,'#e8dcc8',x-12,560-h,24,h);P(c,'#8a8a96',[[x-16,560-h],[x,560-h-70],[x+16,560-h]])});Rc(c,'#2a3a5a',0,560,1280,160)}},
+{ar:'كندا',en:'Canada',ac:'#7ad0ff',f:'تملك كندا أطول خط ساحلي في العالم.',
+ d:c=>{Rc(c,'#FF0000',0,0,150,400);Rc(c,'#fff',150,0,300,400);Rc(c,'#FF0000',450,0,150,400);P(c,'#FF0000',sym(300,[[0,95],[18,140],[48,128],[40,178],[82,160],[70,196],[96,210],[56,248],[66,268],[12,262],[6,305]]))},
+ s:c=>{sky(c,'#1d4f8a','#6fb6e8','#cfe6f5');P(c,'#5a6a82',[[0,480],[180,260],[320,360],[520,190],[760,380],[960,230],[1280,420],[1280,480]]);P(c,'#fff',[[520,190],[450,270],[500,250],[540,300],[580,255],[620,280]]);P(c,'#fff',[[960,230],[900,300],[950,285],[990,320],[1040,280]]);const g=c.createLinearGradient(0,470,0,720);g.addColorStop(0,'#35d0c0');g.addColorStop(1,'#0e6a78');c.fillStyle=g;c.fillRect(0,470,1280,250);for(let k=0;k<26;k++)pine(c,rnd(k)*1280,500+rnd(k+4)*30,.8+rnd(k+2)*.7,'#0f3d2a')}},
+{ar:'فرنسا',en:'France',ac:'#ff8a7a',f:'يُعاد طلاء برج إيفل كل سبع سنوات تقريباً.',
+ d:c=>{Rc(c,'#0055A4',0,0,200,400);Rc(c,'#fff',200,0,200,400);Rc(c,'#EF4135',400,0,200,400)},
+ s:c=>{sky(c,'#2a2c6e','#d4668f','#ffb27a');Ci(c,'#ffe0a0',640,420,80);P(c,'#40322c',[[630,90],[650,90],[690,330],[730,470],[800,570],[735,570],[690,480],[640,430],[590,480],[545,570],[480,570],[550,470],[590,330]]);Rc(c,'#40322c',595,328,90,14);Rc(c,'#40322c',565,468,150,16);c.strokeStyle='rgba(255,200,120,.35)';c.lineWidth=2;for(let k=0;k<10;k++){c.beginPath();c.moveTo(600+k*4,340+k*12);c.lineTo(680-k*4,380+k*12);c.stroke()}Ci(c,'#ffd070',640,84,8);Rc(c,'#14122e',0,570,1280,150)}},
+{ar:'أستراليا',en:'Australia',ac:'#ff9a6a',f:'استغرق بناء دار أوبرا سيدني 14 عاماً، وافتُتحت عام 1973.',
+ d:c=>{Rc(c,'#012169',0,0,600,400);c.save();c.beginPath();c.rect(0,0,300,200);c.clip();c.strokeStyle='#fff';c.lineWidth=40;c.beginPath();c.moveTo(0,0);c.lineTo(300,200);c.moveTo(300,0);c.lineTo(0,200);c.stroke();c.strokeStyle='#C8102E';c.lineWidth=14;c.stroke();Rc(c,'#fff',0,80,300,40);Rc(c,'#fff',130,0,40,200);Rc(c,'#C8102E',0,90,300,20);Rc(c,'#C8102E',140,0,20,200);c.restore();St(c,'#fff',150,300,58,24,7,U);[[460,90,24],[395,185,24],[505,200,24],[455,310,24],[470,225,12]].forEach(([x,y,r])=>St(c,'#fff',x,y,r,r*.45,7,U))},
+ s:c=>{sky(c,'#ff9a6a','#ffd1a0','#7fb0c8');Ci(c,'#fff0c8',900,420,70);c.strokeStyle='#4a4048';c.lineWidth=14;c.beginPath();c.arc(300,640,300,Math.PI*1.1,Math.PI*1.9);c.stroke();const g=c.createLinearGradient(0,500,0,720);g.addColorStop(0,'#3a8ab8');g.addColorStop(1,'#0f4a78');c.fillStyle=g;c.fillRect(0,500,1280,220);Rc(c,'#d8cdb8',380,500,520,34);[[420,520,150,260],[560,520,170,330],[720,520,150,250],[820,520,100,170]].forEach(([x,y,w,h],k)=>{c.fillStyle=k%2?'#f4efe6':'#fffaf0';c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+w*.1,y-h,x+w*.55,y-h);c.quadraticCurveTo(x+w*1.05,y-h*.5,x+w,y);c.fill()})}}
+];
+const CODES=['ph','tn','no','es','de','pl','be','my','lk','kz','jp','tr','ca','fr','au'];const N=15,LAST=17,SC=$('#sc'),sx=SC.getContext('2d');function $(s){return document.querySelector(s)}
+/* ---------- كوكب الأرض ---------- */
+const POLY=[[[-168,66],[-140,70],[-95,72],[-80,68],[-62,58],[-60,46],[-76,35],[-80,25],[-90,29],[-97,26],[-97,20],[-87,21],[-88,16],[-83,10],[-78,8],[-86,12],[-95,16],[-105,20],[-117,32],[-124,40],[-125,49],[-135,58],[-150,60],[-165,60]],[[-78,8],[-62,10],[-50,0],[-35,-6],[-40,-22],[-48,-27],[-58,-38],[-65,-42],[-68,-52],[-74,-50],[-72,-35],[-70,-18],[-81,-6],[-80,0]],[[-17,21],[-10,32],[10,37],[32,31],[35,28],[43,12],[51,12],[40,-5],[40,-15],[35,-25],[20,-35],[12,-18],[9,-1],[9,4],[-8,4],[-17,14]],[[-10,36],[-9,43],[-1,46],[-5,48],[5,53],[8,57],[10,58],[5,62],[15,69],[30,71],[60,69],[80,73],[110,77],[140,72],[170,70],[180,66],[165,60],[142,59],[135,48],[127,40],[122,30],[110,20],[108,11],[100,2],[98,16],[92,22],[80,14],[77,8],[72,20],[67,25],[57,25],[50,29],[50,25],[56,24],[58,20],[52,16],[43,13],[35,28],[32,31],[36,36],[27,37],[26,41],[20,40],[16,38],[12,42],[8,44],[3,43],[-5,36]],[[114,-22],[130,-12],[142,-11],[146,-19],[153,-27],[150,-37],[140,-38],[130,-32],[115,-34]],[[-55,60],[-45,60],[-20,70],[-20,82],[-60,82],[-72,76]],[[-6,50],[2,52],[-3,58],[-6,56]],[[130,31],[135,34],[141,40],[142,45],[138,37]],[[44,-25],[50,-15],[48,-13],[43,-22]],[[95,5],[105,-6],[102,-4],[98,2]],[[109,2],[118,7],[119,-2],[111,-3]],[[-180,-70],[180,-70],[180,-90],[-180,-90]]];
+function makeEarth(){const W=1024,H=512,m=document.createElement('canvas');m.width=W;m.height=H;const mc=m.getContext('2d');mc.fillStyle='#000';mc.fillRect(0,0,W,H);mc.fillStyle='#fff';POLY.forEach(p=>{mc.beginPath();p.forEach(([lo,la],k)=>{const x=(lo+180)/360*W,y=(90-la)/180*H;k?mc.lineTo(x,y):mc.moveTo(x,y)});mc.closePath();mc.fill()});if('filter' in mc){const b=document.createElement('canvas');b.width=W;b.height=H;const bc=b.getContext('2d');bc.filter='blur(2px)';bc.drawImage(m,0,0);mc.clearRect(0,0,W,H);mc.drawImage(b,0,0)}
+ const md=mc.getImageData(0,0,W,H).data,col=document.createElement('canvas'),bu=document.createElement('canvas');col.width=bu.width=W;col.height=bu.height=H;const cc=col.getContext('2d'),bb=bu.getContext('2d'),ci=cc.createImageData(W,H),bi=bb.createImageData(W,H);
+ for(let y=0;y<H;y++){const lat=Math.abs(90-y/H*180);for(let x=0;x<W;x++){const k=(y*W+x)*4,l=md[k]/255,e=fbm(x/60,y/60,4),d=fbm(x/90+9,y/90+4,3);let r,g,b,h=0;
+  if(l<.5){const t=l*2,w=fbm(x/40,y/40,3);r=8+t*20+w*10;g=40+t*110+w*20;b=95+t*90+w*30}
+  else{h=e;if(lat>68||(lat>58&&e>.62)){r=g=b=232}else if(lat<36&&lat>10&&d>.5){r=190+e*30;g=160+e*30;b=100+e*20}else if(e>.62){r=125;g=110;b=92}else{r=50+e*70;g=95+e*50;b=45+e*20}}
+  ci.data[k]=r;ci.data[k+1]=g;ci.data[k+2]=b;ci.data[k+3]=255;const v=l>.5?90+h*165:0;bi.data[k]=bi.data[k+1]=bi.data[k+2]=v;bi.data[k+3]=255}}
+ cc.putImageData(ci,0,0);bb.putImageData(bi,0,0);
+ const cl=document.createElement('canvas');cl.width=512;cl.height=256;const lc=cl.getContext('2d'),li=lc.createImageData(512,256);for(let y=0;y<256;y++)for(let x=0;x<512;x++){const k=(y*512+x)*4,v=Math.max(0,fbm(x/38,y/22,5)-.46)*3.2;li.data[k]=li.data[k+1]=li.data[k+2]=255;li.data[k+3]=Math.min(255,v*255)}lc.putImageData(li,0,0);return[col,bu,cl]}
+function h(x,y){const n=Math.sin(x*127.1+y*311.7)*43758.5453;return n-Math.floor(n)}
+function vn(x,y){const xi=Math.floor(x),yi=Math.floor(y),xf=x-xi,yf=y-yi,u=xf*xf*(3-2*xf),v=yf*yf*(3-2*yf);return(h(xi,yi)*(1-u)+h(xi+1,yi)*u)*(1-v)+(h(xi,yi+1)*(1-u)+h(xi+1,yi+1)*u)*v}
+function fbm(x,y,o){let s=0,a=.5;for(let k=0;k<o;k++){s+=a*vn(x,y);x*=2;y*=2;a/=2}return s*1.9}
+const ren=new THREE.WebGLRenderer({canvas:$('#gl'),antialias:true,alpha:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,200);cam.position.z=8;
+scene.add(new THREE.AmbientLight(0x5a6aa8,.28));const sun=new THREE.DirectionalLight(0xfff0dd,2.3);sun.position.set(6,2,4);scene.add(sun);
+const G=new THREE.Group(),[ct,bt,clt]=makeEarth(),T=c=>{const t=new THREE.CanvasTexture(c);t.anisotropy=8;return t};
+const earth=new THREE.Mesh(new THREE.SphereGeometry(1.4,64,64),new THREE.MeshPhongMaterial({map:T(ct),bumpMap:T(bt),bumpScale:.04,specular:0x335577,shininess:18}));
+{const L=new THREE.TextureLoader();L.setCrossOrigin('anonymous');const B='https://cdn.jsdelivr.net/gh/mrdoob/three.js@r128/examples/textures/planets/',M=earth.material;
+L.load(EARTH_URL||B+'earth_atmos_2048.jpg',t=>{t.anisotropy=8;M.map=t;M.needsUpdate=true},undefined,()=>{});
+L.load(B+'earth_normal_2048.jpg',t=>{M.bumpMap=null;M.normalMap=t;M.normalScale.set(.85,.85);M.needsUpdate=true},undefined,()=>{});
+L.load(B+'earth_specular_2048.jpg',t=>{M.specularMap=t;M.needsUpdate=true},undefined,()=>{});
+L.load(B+'earth_clouds_1024.png',t=>{clouds.material.map=t;clouds.material.needsUpdate=true},undefined,()=>{})}
+const clouds=new THREE.Mesh(new THREE.SphereGeometry(1.43,64,64),new THREE.MeshPhongMaterial({map:T(clt),transparent:true,opacity:.85,depthWrite:false}));
+const atm=new THREE.Mesh(new THREE.SphereGeometry(1.4*1.14,64,64),new THREE.ShaderMaterial({transparent:true,side:THREE.BackSide,blending:THREE.AdditiveBlending,depthWrite:false,vertexShader:'varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'varying vec3 n;void main(){float i=pow(.74-dot(n,vec3(0,0,1.)),3.);gl_FragColor=vec4(.25,.55,1.,1.)*i*1.8;}'}));
+const E=new THREE.Group();E.rotation.z=.41;E.add(earth,clouds);G.add(E,atm);scene.add(G);
+{const n=1400,p=new Float32Array(n*3);for(let k=0;k<n;k++){const r=30+Math.random()*50,a=Math.random()*6.283,b=Math.acos(2*Math.random()-1);p[k*3]=r*Math.sin(b)*Math.cos(a);p[k*3+1]=r*Math.sin(b)*Math.sin(a);p[k*3+2]=-Math.abs(r*Math.cos(b))}const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(p,3));scene.add(new THREE.Points(g,new THREE.PointsMaterial({size:.13,color:0xcfe0ff,transparent:true,opacity:.85})))}
+/* العلم */
+const fc=document.createElement('canvas');fc.width=600;fc.height=400;const fx=fc.getContext('2d'),tex=new THREE.CanvasTexture(fc);tex.anisotropy=8;
+const FW=4.5,FH=3,fg=new THREE.PlaneGeometry(FW,FH,36,24),fm=new THREE.Mesh(fg,new THREE.MeshPhongMaterial({map:tex,side:THREE.DoubleSide,shininess:30,specular:0x444444,transparent:true,alphaTest:.05}));
+const F=new THREE.Group();F.add(fm);scene.add(F);F.scale.setScalar(0);const base=Float32Array.from(fg.attributes.position.array);
+/* جسيمات */
+const PN=500,pp=new Float32Array(PN*3),pc=new Float32Array(PN*3),pv=new Float32Array(PN*3),pl=new Float32Array(PN),pcol=new Float32Array(PN*3);let pk=0;for(let k=0;k<PN;k++)pp[k*3+1]=-999;
+const pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pp,3));pg.setAttribute('color',new THREE.BufferAttribute(pc,3));scene.add(new THREE.Points(pg,new THREE.PointsMaterial({size:.09,vertexColors:true,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false})));
+function burst(n,x,y){for(let k=0;k<n;k++){const j=pk++%PN,a=Math.random()*6.283,s=2+Math.random()*3.5;pp[j*3]=x;pp[j*3+1]=y;pp[j*3+2]=.8;pv[j*3]=s*Math.cos(a);pv[j*3+1]=s*Math.sin(a);pv[j*3+2]=Math.random()*2;pl[j]=1;pcol.set(k%2?[1,.8,.4]:[.5,.85,1],j*3)}}
+/* الحالة */
+let i=0,tm=null,S={},mx=0,my=0,tt=0,spin=0,fS=0,fV=0;const cur={x:-3,y:0,s:1.6,fx:0,fy:.6},tar={x:-3,y:0,s:1.6,fx:0,fy:.6};let fT=0;
+const inRound=()=>i>=2&&i<=16;
+function reset(){S={rev:false,opts:null,pick:null,left:10}}
+function layout(){const A=innerWidth/innerHeight,k=Math.min(1,A/1.78),n=A<1;let t;
+ if(i===0||i===LAST)t=n?[0,2.6,.8]:[-3.2*k,0,1.6];else if(i===1)t=n?[0,2.6,.7]:[-4.4*k,-.3,1.1];else t=[0,0,.001];
+ tar.x=t[0];tar.y=t[1];tar.s=t[2];
+ if(inRound()){if(S.rev){tar.fx=-4.3*k;tar.fy=2.4;fT=.26}else{tar.fx=0;tar.fy=.55;fT=Math.min(1,A/1.5)*.92}}else fT=0}
+function size(){ren.setSize(innerWidth,innerHeight,false);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();layout()}
+addEventListener('resize',size);addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+let last=performance.now();
+function loop(now){requestAnimationFrame(loop);const dt=Math.min(.05,(now-last)/1000);last=now;tt+=dt;
+ for(const k in cur)cur[k]+=(tar[k]-cur[k])*(k[0]==='f'?.09:.06);
+ G.visible=cur.s>.02;G.position.set(cur.x,cur.y,0);G.scale.setScalar(cur.s);E.rotation.y+=dt*.12;clouds.rotation.y+=dt*.03;
+ cam.position.set(Math.sin(tt*.15)*.5+mx*.4,Math.cos(tt*.11)*.2-my*.25,8);cam.lookAt(0,0,0);
+ fV+=(fT-fS)*.14;fV*=.78;fS+=fV;F.scale.setScalar(Math.max(0,fS));F.visible=fS>.01;F.position.set(cur.fx,cur.fy,0);
+ if(spin>0)spin=Math.max(0,spin-dt*.9);F.rotation.y=mx*.4+spin*spin*6.283;F.rotation.x=my*.25;
+ if(F.visible){const a=fg.attributes.position;for(let k=0;k<a.count;k++){const x=base[k*3],y=base[k*3+1];a.array[k*3+2]=Math.sin(x*1.7-tt*2.4+y*.7)*.11*(.3+.7*(x+FW/2)/FW)}a.needsUpdate=true;fg.computeVertexNormals()}
+ for(let k=0;k<PN;k++){if(pl[k]<=0)continue;pl[k]-=dt*.6;pv[k*3+1]-=dt*2;for(let j=0;j<3;j++)pp[k*3+j]+=pv[k*3+j]*dt;const f=Math.max(0,pl[k]);for(let j=0;j<3;j++)pc[k*3+j]=pcol[k*3+j]*f;if(pl[k]<=0)pp[k*3+1]=-999}
+ pg.attributes.position.needsUpdate=true;pg.attributes.color.needsUpdate=true;ren.render(scene,cam)}
+/* الواجهة */
+const ui=$('#ui');
+function shuffle(a){for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
+function slide(an){const a=an?'in':'';
+ if(i===0)return`<div class="side"><div class="glass ${a}"><h1>حول العالم</h1><div class="en2">AROUND THE WORLD</div><p>15 دولة.. 15 علماً.. هل تستطيع التعرف عليها جميعاً؟</p><button class="btn pulse" data-a="next">ابدأ الرحلة</button></div></div>`;
+ if(i===1)return`<div class="mid"><h2 class="${a}">كيف تسير الرحلة؟</h2><div class="cards ${a}"><div class="glass"><b>🚩</b>شاهد العلم جيداً</div><div class="glass"><b>⏱️</b>لديك 10 ثوانٍ للتخمين</div><div class="glass"><b>💡</b>اطلب مساعدة عبر أربعة خيارات</div><div class="glass"><b>🏛️</b>اكشف الدولة والمعلم السياحي</div><div class="glass"><b>✍️</b>سجّل إجاباتك بنفسك</div></div><button class="btn ${a}" data-a="next">انطلق</button></div>`;
+ if(i===LAST)return`<div class="side"><div class="glass ${a}"><h2>كانت رحلة قصيرة حول العالم.. لكن الجمال في التفاصيل!</h2><p>شكراً لمشاركتكم الرحلة.</p><button class="btn" data-a="restart">العودة إلى البداية</button></div></div>`;
+ const r=i-2,f=FL[r],L=S.left,dots=FL.map((_,k)=>`<i class="${k===r?'cur':k<r?'d':''}"></i>`).join('');
+ const tmr=S.rev?'':`<div class="glass timer ${L<=3?'w':''}" id="tm"><svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="34" stroke="rgba(255,255,255,.15)"/><circle id="tr" cx="38" cy="38" r="34" stroke-dasharray="213.6" stroke-dashoffset="${213.6*(1-L/10)}"/></svg><span id="tn">${L}</span></div>`;
+ const op=S.opts?`<div class="opts ${S.rev?'top':''}">${S.opts.map(k=>`<button class="oc ${S.rev&&k===r?'ok':S.rev?'dim':S.pick===k?'pk':''}" data-o="${k}"><span>${S.rev&&k===r?'✓ ':''}${FL[k].ar}</span><small>${FL[k].en}</small></button>`).join('')}</div>`:'';
+ const inf=S.rev?`<div class="glass info"><div class="ar">${f.ar}</div><div class="en">${f.en.toUpperCase()}</div><p class="fact">${f.f}</p></div>`:'';
+ return`<div class="top"><div class="glass chip">الجولة ${r+1} من ${N}</div>${S.rev?'':`<div class="glass chip q">${L<=0?'انتهى الوقت! ⏰':'هل تعرف هذه الدولة؟'}</div>`}<div class="glass chip dots">${dots}</div></div>${tmr}${op}${inf}`}
+function render(an=true){ui.innerHTML=slide(an);const rd=inRound();SC.className=rd?'on'+(S.rev?' rev':''):'';
+ document.documentElement.style.setProperty('--a',rd?FL[i-2].ac:'#5ec8ff');
+ document.querySelectorAll('#bar [data-a]').forEach(b=>{const a=b.dataset.a;b.disabled=(a==='prev'&&i===0)||(a==='next'&&i===LAST)||((a==='reset'||a==='opts'||a==='reveal')&&(!rd||S.rev))});layout()}
+function drawScene(r){FL[r].s(sx);const p=FL[r].p;if(p){const im=new Image();im.onload=()=>{if(i-2===r)sx.drawImage(im,0,0,1280,720)};im.src=p}}
+function timer(){clearInterval(tm);tm=setInterval(()=>{if(S.rev||!inRound()){clearInterval(tm);return}if(S.left>0)S.left--;const t=$('#tm');if(t){$('#tn').textContent=S.left;$('#tr').style.strokeDashoffset=213.6*(1-S.left/10);if(S.left<=3)t.classList.add('w')}if(S.left<=0){clearInterval(tm);render(false)}},1000)}
+function go(n){i=Math.max(0,Math.min(LAST,n));clearInterval(tm);reset();if(inRound()){const r=i-2;fx.clearRect(0,0,600,400);FL[r].d(fx);tex.needsUpdate=true;{const im=new Image();im.crossOrigin='anonymous';im.onload=()=>{if(i-2!==r)return;const k=Math.min(600/im.width,400/im.height),w=im.width*k,h=im.height*k;fx.clearRect(0,0,600,400);fx.drawImage(im,(600-w)/2,(400-h)/2,w,h);tex.needsUpdate=true};im.src='https://flagcdn.com/w640/'+CODES[r]+'.png'}drawScene(r);fS=0;fV=0;timer()}render()}
+const act={next:()=>go(i+1),prev:()=>go(i-1),restart:()=>go(0),
+ reset(){if(!inRound()||S.rev)return;S.left=10;timer();render(false)},
+ opts(){if(!inRound()||S.rev||S.opts)return;const r=i-2;S.opts=shuffle([r,...shuffle(FL.map((_,k)=>k).filter(k=>k!==r)).slice(0,3)]);render(false)},
+ reveal(){if(!inRound()||S.rev)return;S.rev=true;clearInterval(tm);spin=1;render(false);burst(120,cur.fx,cur.fy)},
+ fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen()}};
+document.addEventListener('click',e=>{const o=e.target.closest('[data-o]');if(o&&!S.rev){S.pick=+o.dataset.o;render(false);return}const b=e.target.closest('[data-a]');if(b){act[b.dataset.a]();b.blur()}});
+addEventListener('keydown',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;const k=e.key;
+ if(k==='ArrowRight')act.next();else if(k==='ArrowLeft')act.prev();else if(k===' '){e.preventDefault();act.reveal()}else if(k==='r'||k==='R')act.reset();else if(k==='f'||k==='F')act.fs();else if(k==='h'||k==='H')act.opts()});
+reset();size();render();requestAnimationFrame(loop);
+</script>
+</body>
+</html>
